@@ -1,9 +1,11 @@
 Design
 ======
 
-The system can be described using the diagram beneath:
+.. figure::
+   images/kamstrup_multical.png 
+   :figwidth: 90%
 
-TODO: image of whole system
+   The kamstrup multical heating meter and its internals, including space for expansion boards.
 
 The heart of the system is the Kamstrup Multical 601 meter. This meter is found in households in Denmark and other countries as well.
 The Meter is normally the property of the company providing the heating infrastructure. Therefore they are mostly
@@ -12,8 +14,12 @@ This however is not the case at Christiania where we have bought the meters and 
 This gives us a rare opportunity to open the meter and install new electronics inside it where Kamsturp left room
 for expansion boards like shown underneath:
 
-TODO: image of open kamstrup meter
+.. figure::
+   images/pcb_comparison.png 
+   :figwidth: 90%
 
+   Our ESP8266 pcb, its uart daughterboard and in comparison the propiretary kamstrup wifi module.
+   
 Connected to the kamstrup meter is a microcontroller using a UART connection to talk to the Kamstrup meter.
 The microcontroller has onboard wifi and and external antenna is connected to the device with an extension cable.
 Both the microcontroller and the Kamstrup meter gets power from a builtin power supply.

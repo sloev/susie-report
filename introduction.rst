@@ -15,6 +15,14 @@ the ability to follow, and react upon, their usage and maybe lead to a lower pel
 I started this project as a prototype that includes a device that transmits household heating usage to a central
 server that will visualize it in html.
 
+Collaboration
+-------------
+
+The project has been a collaboration between sloev and Kristoffer Ek from Christiania Nabovarme.
+All source code, pcb layout, debugging and developement in general has happened onsite at Christiania Nabovarme.
+All sources are released through the github accounts belonging to Nabovarme.
+See **https://github.com/nabovarme/kamstrup-wifi** for details
+
 
 Problem formulation
 -------------------
